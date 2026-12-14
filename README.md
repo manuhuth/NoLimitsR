@@ -22,7 +22,7 @@ remotes::install_github("manuhuth/NoLimitsR")
 NoLimitsR::install_nolimits()
 ```
 
-`install_nolimits()` adds NoLimits.jl (>= 0.3.0, from the registry), CairoMakie and
+`install_nolimits()` adds NoLimits.jl (>= 0.4.0, from the registry), CairoMakie and
 AlgebraOfGraphics to a shared Julia environment named `NoLimitsR`. It downloads and precompiles the Julia packages, which takes
 several minutes on the first run. Optional integrations go through the same call:
 
